@@ -1,5 +1,24 @@
 [
   {
+    "id": "fire-reddit-povertyfinance",
+    "title": "r/PovertyFinance - Upward Financial Mobility",
+    "platform": "Reddit",
+    "category": "Financial Foundations",
+    "memberCount": "2,400,000+ members",
+    "description": "Actionable financial advice, credit score rehabilitation, emergency fund guidance, and debt eradication for building wealth from scratch.",
+    "joinUrl": "https://www.reddit.com/r/PovertyFinance/",
+    "tags": [
+      "povertyfinance",
+      "debt-free",
+      "financial-literacy",
+      "emergency-fund"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "fire-reddit-baristafire",
     "title": "r/BaristaFIRE - Semi-Retirement & Supplemental Work",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -1032,24 +1051,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-reddit-povertyfinance",
-    "title": "r/PovertyFinance - Upward Financial Mobility",
-    "platform": "Reddit",
-    "category": "Financial Foundations",
-    "memberCount": "2,400,000+ members",
-    "description": "Actionable financial advice, credit score rehabilitation, emergency fund guidance, and debt eradication for building wealth from scratch.",
-    "joinUrl": "https://www.reddit.com/r/PovertyFinance/",
-    "tags": [
-      "povertyfinance",
-      "debt-free",
-      "financial-literacy",
-      "emergency-fund"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-reddit-frugal",
