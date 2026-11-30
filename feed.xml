@@ -4,10 +4,17 @@
     <title>FIRE Movement &amp; Wealth Building Hub</title>
     <link>https://fire-personal-finance-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 08:34:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:13:51 GMT</lastBuildDate>
     <atom:link href="https://fire-personal-finance-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: r/frugal - Waste Reduction &amp; Value Optimization (Reddit)</title>
+      <link>https://www.reddit.com/r/frugal/</link>
+      <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-reddit-frugal-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:13:51 GMT</pubDate>
+      <description>Newly verified community added to FIRE Movement &amp; Wealth Building Hub: Everyday strategies for minimizing wasteful expenditures, DIY repairs, energy savings, and maximizing purchasing power to boost savings rates.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/PovertyFinance - Upward Financial Mobility (Reddit)</title>
       <link>https://www.reddit.com/r/PovertyFinance/</link>
       <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-reddit-povertyfinance-2026-11-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-personal-finance-hub-discord-20261031-1-2026-10-31</guid>
       <pubDate>Sat, 31 Oct 2026 06:52:36 GMT</pubDate>
       <description>Newly verified community added to FIRE Movement &amp; Wealth Building Hub: The official Discord community for Vue.js, Nuxt, Vite, Pinia, and frontend ecosystem tools.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Next.js Developers Discord (Discord)</title>
-      <link>https://discord.gg/nextjs</link>
-      <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-personal-finance-hub-discord-20261029-1-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 06:00:40 GMT</pubDate>
-      <description>Newly verified community added to FIRE Movement &amp; Wealth Building Hub: Official community Discord for Vercel Next.js developers, Server Components, and App Router architectures.</description>
     </item>
   </channel>
 </rss>
