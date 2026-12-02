@@ -1,5 +1,24 @@
 [
   {
+    "id": "fire-reddit-fireuk",
+    "title": "r/FIREUK - British Financial Independence",
+    "platform": "Reddit",
+    "category": "UK FIRE",
+    "memberCount": "230,000+ members",
+    "description": "British financial independence forum covering Stocks & Shares ISAs, SIPPs, pension allowances, and UK tax-advantaged retirement planning.",
+    "joinUrl": "https://www.reddit.com/r/FIREUK/",
+    "tags": [
+      "fireuk",
+      "isa",
+      "sipp",
+      "uk-finance"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-02"
+  },
+  {
     "id": "fire-reddit-frugal",
     "title": "r/frugal - Waste Reduction & Value Optimization",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-30"
   },
   {
@@ -1070,24 +1089,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-reddit-fireuk",
-    "title": "r/FIREUK - British Financial Independence",
-    "platform": "Reddit",
-    "category": "UK FIRE",
-    "memberCount": "230,000+ members",
-    "description": "British financial independence forum covering Stocks & Shares ISAs, SIPPs, pension allowances, and UK tax-advantaged retirement planning.",
-    "joinUrl": "https://www.reddit.com/r/FIREUK/",
-    "tags": [
-      "fireuk",
-      "isa",
-      "sipp",
-      "uk-finance"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-reddit-fiaustralia",
