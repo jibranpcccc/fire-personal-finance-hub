@@ -4,10 +4,17 @@
     <title>FIRE Movement &amp; Wealth Building Hub</title>
     <link>https://fire-personal-finance-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 09:33:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:00:43 GMT</lastBuildDate>
     <atom:link href="https://fire-personal-finance-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: r/eupersonalfinance - European Wealth Building (Reddit)</title>
+      <link>https://www.reddit.com/r/eupersonalfinance/</link>
+      <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-reddit-eupersonalfinance-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:43 GMT</pubDate>
+      <description>Newly verified community added to FIRE Movement &amp; Wealth Building Hub: Cross-border discussions on European UCITS ETFs, double taxation agreements, pillar pensions, and FIRE strategies across the EU.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/fiaustralia - Australian FIRE Community (Reddit)</title>
       <link>https://www.reddit.com/r/fiaustralia/</link>
       <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-reddit-fiaustralia-2026-12-06</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-personal-finance-hub-github-20261103-1-2026-11-03</guid>
       <pubDate>Tue, 03 Nov 2026 06:00:38 GMT</pubDate>
       <description>Newly verified community added to FIRE Movement &amp; Wealth Building Hub: Active community discussions and RFCs on Next.js architectures, streaming SSR, and edge rendering.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Rust Language GitHub Discussions (GitHub)</title>
-      <link>https://users.rust-lang.org</link>
-      <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-personal-finance-hub-github-20261102-1-2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 06:00:38 GMT</pubDate>
-      <description>Newly verified community added to FIRE Movement &amp; Wealth Building Hub: Official GitHub Discussions board for the Rust programming language compiler, RFCs, and tools.</description>
     </item>
   </channel>
 </rss>

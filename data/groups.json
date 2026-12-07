@@ -1,5 +1,24 @@
 [
   {
+    "id": "fire-reddit-eupersonalfinance",
+    "title": "r/eupersonalfinance - European Wealth Building",
+    "platform": "Reddit",
+    "category": "European FIRE",
+    "memberCount": "410,000+ members",
+    "description": "Cross-border discussions on European UCITS ETFs, double taxation agreements, pillar pensions, and FIRE strategies across the EU.",
+    "joinUrl": "https://www.reddit.com/r/eupersonalfinance/",
+    "tags": [
+      "eupersonalfinance",
+      "ucits-etf",
+      "europe-investing",
+      "tax-efficiency"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "fire-reddit-fiaustralia",
     "title": "r/fiaustralia - Australian FIRE Community",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -1108,24 +1127,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-reddit-eupersonalfinance",
-    "title": "r/eupersonalfinance - European Wealth Building",
-    "platform": "Reddit",
-    "category": "European FIRE",
-    "memberCount": "410,000+ members",
-    "description": "Cross-border discussions on European UCITS ETFs, double taxation agreements, pillar pensions, and FIRE strategies across the EU.",
-    "joinUrl": "https://www.reddit.com/r/eupersonalfinance/",
-    "tags": [
-      "eupersonalfinance",
-      "ucits-etf",
-      "europe-investing",
-      "tax-efficiency"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-reddit-fireind",
