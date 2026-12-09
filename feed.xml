@@ -4,10 +4,17 @@
     <title>FIRE Movement &amp; Wealth Building Hub</title>
     <link>https://fire-personal-finance-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 07:18:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:59:20 GMT</lastBuildDate>
     <atom:link href="https://fire-personal-finance-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: r/ETFs - Exchange Traded Funds &amp; Indexing (Reddit)</title>
+      <link>https://www.reddit.com/r/ETFs/</link>
+      <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-reddit-etfs-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 06:59:20 GMT</pubDate>
+      <description>Newly verified community added to FIRE Movement &amp; Wealth Building Hub: Deep dives into global equity ETFs, expense ratios, factor tilts, thematic sector funds, and building resilient passive index portfolios.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/FIRE_Ind - Financial Independence India (Reddit)</title>
       <link>https://www.reddit.com/r/FIRE_Ind/</link>
       <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-reddit-fireind-2026-12-08</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-personal-finance-hub-forum-20261106-1-2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 06:00:41 GMT</pubDate>
       <description>Newly verified community added to FIRE Movement &amp; Wealth Building Hub: Global developer blogging and discussion platform sharing tutorials, benchmarks, and project breakdowns.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Stack Overflow Python Questions (Forum)</title>
-      <link>https://stackoverflow.com/questions/tagged/python</link>
-      <guid isPermaLink="false">https://fire-personal-finance-hub.vercel.app/#fire-personal-finance-hub-forum-20261104-1-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 06:00:48 GMT</pubDate>
-      <description>Newly verified community added to FIRE Movement &amp; Wealth Building Hub: The world's largest repository of solved Python questions, debugging threads, and code snippets.</description>
     </item>
   </channel>
 </rss>
