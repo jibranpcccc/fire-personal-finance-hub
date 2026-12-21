@@ -1,5 +1,24 @@
 [
   {
+    "id": "fire-reddit-stocks",
+    "title": "r/stocks - Global Equities & Long-Term Compounding",
+    "platform": "Reddit",
+    "category": "Capital Growth",
+    "memberCount": "7,100,000+ members",
+    "description": "Active discussions on corporate quarterly earnings, fundamental analysis, individual equity selection, and compound capital growth.",
+    "joinUrl": "https://www.reddit.com/r/stocks/",
+    "tags": [
+      "stocks",
+      "equities",
+      "earnings",
+      "capital-growth"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "fire-reddit-investing",
     "title": "r/investing - Core Investment Principles",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1222,24 +1241,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-reddit-stocks",
-    "title": "r/stocks - Global Equities & Long-Term Compounding",
-    "platform": "Reddit",
-    "category": "Capital Growth",
-    "memberCount": "7,100,000+ members",
-    "description": "Active discussions on corporate quarterly earnings, fundamental analysis, individual equity selection, and compound capital growth.",
-    "joinUrl": "https://www.reddit.com/r/stocks/",
-    "tags": [
-      "stocks",
-      "equities",
-      "earnings",
-      "capital-growth"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-discord-personalfinance",
